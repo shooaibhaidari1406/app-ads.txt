@@ -1,0 +1,2 @@
+# Replace pub-XXXXXXXXXXXXXXXX with the AdMob publisher ID (the part before "~" in the App ID).
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
